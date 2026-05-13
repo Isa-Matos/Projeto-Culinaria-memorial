@@ -1,0 +1,171 @@
+body {
+  background-color: #f4e9dc;
+  width: 100%;
+  overflow-x: hidden;
+}
+
+header { 
+  
+  background-color: #4b2e18;
+  color: #f4e9dc;
+  margin: 1% 2% 2% 1%;
+ 
+}
+nav a {
+  color: #f4e9dc;
+  position: relative;
+  bottom: -250px;
+  left: 75%;
+  text-decoration: none; 
+  margin: 20px;
+  
+}
+.Gusto {
+  font-family: 'Ballet';
+  color: #f4e9dc;
+  font-weight: 100;
+  font-size: 70px;
+  text-align: center;
+ }
+
+.WA {
+  font-family: 'Times New Roman', Times, serif;
+  color: #f4e9dc;
+  font-weight: 90;
+  font-size: 30px;
+  font-family: 'Cormorant';
+  text-align: center;
+  position: relative;
+  top: -100px;
+}
+main {
+  background-image: url(imagens/IMG_0519.jpg);
+  margin: 1% 2% 2% 1%;
+background-repeat: no-repeat; /* impede repetição */
+  background-size: cover;       /* faz a imagem cobrir toda a tela */
+  background-position: center;  /* centraliza a imagem */
+}
+
+.sobre {
+    font-size: 35px;
+    font-family: 'Bodoni Moda';
+    position: relative;
+    left: 45%;
+    color: #f4e9dc;
+    bottom: -50px;
+   
+}
+p{
+    color: #f4e9dc;
+    position: relative;
+    left: 35%;
+    top: -200px;
+    text-align: justify;
+    font-size: 15px;
+    font-family: 'M PLUS 1p'
+}
+h3 {
+    color: #b2ca8d;
+    position: relative;
+    left: 35%;
+    top: -200px;
+    text-align: justify;
+    font-size: 25px;
+    font-family: 'Bebas Neue';
+}
+.familia {
+    position: relative;
+    bottom: -60px;
+}
+.fe {
+    color: #b2ca8d;
+    position: relative;
+    left: 75%;
+    top: 10px;
+    text-align: justify;
+    font-size: 25px;
+    font-family: 'Bebas Neue';
+}
+.uniao {
+     color: #f4e9dc;
+    position: relative;
+    left: 60%;
+    top: -10px;
+   
+    font-size: 15px;
+    font-family: 'M PLUS 1p'
+}
+.jesus {
+    position: relative;
+    left: 65% ;
+}
+.origem {
+     color: #b2ca8d;
+    position: relative;
+    left: 10%;
+    top: -100px;
+    text-align: justify;
+    font-size: 25px;
+    font-family: 'Bebas Neue';
+}
+.vo {
+     position: relative;
+    top: -100px;
+    left: 5%;
+}
+.surgiu {
+    position: relative;
+    left: 35%;
+    top: -300px;
+}
+.btn-menu {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #4b2e18; /* marrom escuro da paleta */
+    color: #f4e9dc; /* bege claro */
+    text-decoration: none;
+    border-radius: 8px; /* bordas levemente arredondadas */
+    font-family: 'Bodoni Moda', serif;
+    font-weight: 500;
+    transition: background-color 0.3s, transform 0.2s;
+    position: relative;
+    left: 85%;
+    bottom: 1580px;
+}
+
+.btn-menu:hover {
+    background-color: #6b4228; /* tom um pouco mais claro para hover */
+    transform: scale(1.05);
+}
+footer {
+  background-color: #4b2e18; /* marrom escuro da paleta */
+  color: #f4e9dc; /* bege claro */
+   margin: 1% 2% 2% 1%;
+  text-align: center;
+  font-family: 'Bodoni Moda', serif;
+  font-size: 14px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  bottom: -200px;
+}
+
+.footer-links {
+  margin-top: 10px;
+  position: relative;
+  top: -210px;
+}
+
+.footer-links a {
+  color: #f4e9dc;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #c3d0b0; /* tom mais claro da paleta para hover */
+}
